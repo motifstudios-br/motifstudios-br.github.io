@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniControl — Seu semestre em órbita</title>
+<meta name="description" content="Organize disciplinas, acompanhe notas e faltas e estude com o modo foco do UniControl. Conheça o app e baixe para Windows.">
+<link rel="icon" href="assets/marca.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="decolagem.css"><script src="cenarios.js" defer></script><script src="site.js" defer></script>
+<link rel="stylesheet" href="../rede.css"><script defer src="../rede.js"></script></head>
+<body id="inicio">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="googlePlay" viewBox="0 0 24 24">
+<path fill="currentColor" d="M2.6 2.2Q2 2.7 2 4v16q0 1.3.6 1.8L12.4 12ZM3.8 1.3q.8-.3 1.9.3l11.2 6.5-3.45 2.85ZM3.8 22.7q.8.3 1.9-.3l11.2-6.5-3.45-2.85ZM14.5 12l3.8-3.1 3.2 1.85q1.7 1.25 0 2.5L18.3 15.1Z"/>
+</symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 4l9-1.3v8.5H1zm10.5-1.5L23 1v10.2H11.5zM1 12.7h9v8.5L1 20zm10.5 0H23V23l-11.5-1.6z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></symbol>
+<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"/></symbol>
+</defs></svg>
+<header><div class="wrap top"><div id="rede" data-app></div>
+<a class="brand" href="#inicio"><img src="assets/marca.svg" width="34" height="34" alt="">UniControl</a>
+<nav id="nav"><a href="#recursos">Recursos</a><a href="#companheiros">Companheiros</a><a href="#biblioteca">Biblioteca</a><a href="#duvidas">Dúvidas</a><button class="donate" type="button" disabled title="Doações em breve">Apoiar</button></nav>
+<a class="btn primary" aria-label="Escolher plataforma para baixar" href="#download"><svg><use href="#downloadIcon"/></svg>Baixar</a>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</div><div class="rail" aria-hidden="true"><div><svg viewBox="0 0 32 24"><path fill="#6848ec" d="M7 7L3 1h10l4 4Q25 5 31 12q-6 7-14 7l-4 4H3l4-6Z"/><circle cx="20" cy="12" r="3" fill="white"/><path d="M5 9 0 12l5 3" fill="#ff923e"/></svg></div></div></header>
+<main>
+<section class="hero" data-skin="slate">
+<div class="wrap intro">
+<div class="copy">
+<span class="eyebrow"><i>✦</i> Decolagem 33.1 &nbsp; / &nbsp; 3.0.0 Beta</span>
+<h1>Seu semestre<br>em órbita<span>.</span></h1>
+<p>Organize suas aulas, acompanhe notas e faltas e encontre tempo para estudar. Tudo no UniControl, com um gatinho por perto.</p>
+<div class="actions"><div class="platforms"><button class="btn light" disabled title="Em breve para Windows"><svg aria-hidden="true"><use href="#windows"/></svg>Baixar para Windows</button><button class="btn light" disabled title="Em breve na Google Play"><svg aria-hidden="true"><use href="#googlePlay"/></svg>Baixar para Android</button></div><a href="#demo">Experimentar demonstração <svg><use href="#arrow"/></svg></a></div>
+<a class="specs" href="#download">Requisitos e histórico de versões ↓</a>
+</div>
+<div class="showcase">
+<div class="space" aria-hidden="true">
+<svg viewBox="0 0 640 480" class="orbits">
+<defs><linearGradient id="trail"><stop stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".75"/></linearGradient>
+<path id="star" d="M0 -16Q1 -1 13 0Q1 1 0 16Q-1 1-13 0Q-1 -1 0 -16"/></defs>
+<g transform="rotate(-22 320 240)" fill="none" stroke="url(#trail)">
+<ellipse cx="320" cy="240" rx="370" ry="178" opacity=".5"/><ellipse cx="320" cy="240" rx="336" ry="151"/><ellipse cx="320" cy="240" rx="300" ry="126" opacity=".55"/>
+<circle cx="320" cy="240" r="206" opacity=".24" stroke-dasharray="3 8"/><circle cx="655" cy="240" r="6" fill="white"/></g>
+<g fill="white"><use href="#star" x="133" y="114"/><use href="#star" x="520" y="324"/><use href="#star" x="401" y="30"/><use href="#star" x="60" y="246"/></g>
+<g fill="var(--pop)"><use href="#star" transform="translate(94 150) scale(1.6)"/><use href="#star" transform="translate(558 297) scale(1.4)"/><use href="#star" transform="translate(454 393) scale(.8)"/></g>
+<g transform="translate(513 28) rotate(-28)"><circle r="39" fill="var(--pop)"/><path d="M-35 17Q11 22 37-13A39 39 0 0 1-35 17" fill="#332579" opacity=".21"/><path d="M-39-8C-146 15 146 15 39-8" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/></g>
+<circle cx="30" cy="310" r="23" fill="#ff9d72"/><path d="M8 307q22 21 43 -7a23 23 0 0 1-43 7" fill="#ef637a"/>
+</svg>
+<div class="machine"><img src="../assets/foco.png" alt=""></div><img class="cat buddy" id="cat" src="assets/slate.svg" alt="">
+</div>
+</div></div></section>
+<section class="wrap block" id="demo">
+ <small>Experimente no navegador</small>
+ <h2>Seu semestre, na prática.</h2>
+ <p class="lead">Teste com dados de exemplo. Sem conta, sem instalação e sem alterar seu perfil.</p>
+ <div class="sandbox">
+  <div id="tools" role="group" aria-label="Demonstrações"></div>
+  <div class="lab">
+   <div id="nota">
+    <h3>Quanto preciso tirar na próxima prova?</h3>
+    <p>Duas provas de mesmo peso, com notas de 0 a 10.</p>
+    <label>Primeira nota <b id="p1"></b><input type="range" id="grade" min="0" max="10" step=".1" value="6"></label>
+    <label>Média desejada <b id="goal"></b><input type="range" id="mean" min="0" max="10" step=".1" value="7"></label>
+    <output id="required"></output>
+   </div>
+   <div id="faltas" hidden>
+    <h3>Quantas aulas ainda posso perder?</h3><p>Exemplo com 60 aulas e frequência mínima de 75%.</p>
+    <label>Faltas acumuladas <b id="missed"></b><input type="range" id="absences" min="0" max="60" value="8"></label>
+    <output id="left"></output>
+   </div>
+   <div id="foco" hidden>
+    <div class="focus-sky" aria-hidden="true"></div>
+    <div class="focus-top">
+      <h3>Modo foco</h3>
+      <button id="expand" aria-label="Ampliar modo foco" title="Ampliar modo foco"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button id="adjust" aria-label="Ajustar tempo e som" title="Ajustar tempo e som">⚙</button>
+    </div>
+    <div class="focus-modes" role="group" aria-label="Relógio"><button aria-pressed="true">Pomodoro</button><button aria-pressed="false">Cronômetro livre</button></div>
+    <select id="subject" aria-label="Disciplina"><option>Algoritmos</option><option>Cálculo III</option><option>Física I</option></select>
+    <div class="clock-row">
+      <div class="ring"><b id="phase">Pronto para estudar</b><div role="timer" id="clock">25:00</div></div>
+      <img class="buddy" src="assets/slate.svg" alt="">
+    </div>
+    <div class="controls">
+      <button id="start">▶ Iniciar foco</button><button id="rest">Iniciar pausa</button><button id="reset" hidden>Reiniciar</button>
+    </div>
+    <p role="status" id="finished"></p>
+    <dialog id="settings">
+     <form id="settings-form">
+      <h3>Ajustes do modo foco</h3>
+      <label>Objetivo desta sessão<input id="objective" maxlength="90" placeholder="Ex. revisar funções"></label>
+      <label>Ciclos de Pomodoro<select id="cycles"><option value="0">Uma sessão</option><option value="25">4 × 25 min · pausas de 5 min</option><option value="40">4 × 40 min · pausas de 10 min</option><option value="50">4 × 50 min · pausas de 10 min</option></select></label>
+      <div class="lengths"><label>Foco (min)<input type="number" id="minutes" value="25" min="1" max="120" required></label>
+      <label>Pausa (min)<input type="number" id="break-time" value="5" min="1" max="60" required></label></div>
+      <label>Som ambiente<select id="sound"><option value="">Desligado</option><option value="0">Chuva</option><option value="1">Cafeteria</option><option value="2">Lareira</option></select></label>
+      <button type="button" id="listen">Ouvir amostra</button>
+      <button type="button" id="cancel-settings">Cancelar</button><button>Salvar</button>
+     </form>
+    </dialog>
+   </div>
+   <div id="cartas" hidden>
+    <h3>Revise com flashcards</h3><p id="round"></p><output id="question"></output>
+    <button id="reveal">Ver resposta</button><button id="again" hidden>Revisar depois</button><button id="correct" hidden>Acertei</button>
+   </div>
+   <div id="agenda" hidden>
+    <h3>Sua semana de aulas</h3><p>De 12 a 18 de abril · Semana fictícia</p>
+    <div id="days" role="group" aria-label="Dia da semana"></div><output id="event"></output>
+   </div>
+   <div id="acervo" hidden>
+    <h3>Sua primeira conquista</h3><p>Conclua a missão de exemplo para adicionar um livro à estante.</p>
+    <button class="unlock">Concluir missão</button><a href="#biblioteca">Visitar a estante ↓</a>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="tint wave" id="companheiros"><div class="wrap block">
+ <small>Tripulação</small><h2>Escolha seu companheiro.</h2>
+ <p class="lead">Clique em um gatinho para mudar as cores do site. A escolha fica neste navegador.</p>
+ <div class="crew" role="group" aria-label="Companheiros"></div>
+ <p id="skin" aria-live="polite"></p>
+</div></section>
+<section class="wrap block" id="recursos">
+ <small id="como">Como funciona</small><h2>Da primeira aula à última prova.</h2>
+ <div class="journey">
+  <div id="steps" role="group" aria-label="Etapas do semestre"></div>
+  <div class="stage">
+   <button class="screen" aria-label="Ampliar captura"><img id="capture" alt=""><span>Ampliar ↗</span></button>
+   <a id="try" href="#demo"></a>
+  </div>
+ </div>
+</section>
+<section class="library wave" id="biblioteca" data-scene="noite"><div class="wrap block">
+ <small>Prévia interativa</small>
+ <h2>Biblioteca Orbital</h2>
+ <div id="sections" role="group" aria-label="Seções da Biblioteca Orbital"></div>
+ <div class="shelf-panel">
+  <div class="collection">
+   <div class="room-sky" aria-hidden="true"></div>
+   <div class="toolbar"><div><small>Nível 1 de 5</small><h3>Cápsula espacial</h3></div>
+    <div class="pages"><button aria-label="Estante anterior">‹</button><b id="shelf-name">Estante 1</b><button aria-label="Próxima estante">›</button></div>
+   </div>
+   <div class="reading">
+    <div class="shelves"><div id="books" role="group" aria-label="Livros"></div><div id="next-books" aria-hidden="true"></div></div>
+    <img class="buddy" src="assets/slate.svg" alt="">
+   </div>
+   <div class="room-caption"><b id="finish">Branco lunar</b><span id="total"></span></div>
+   <output id="book">Toque em um livro para recordar a tarefa que o conquistou.</output>
+  </div>
+  <aside>
+   <h3>Seu progresso</h3>
+   <div class="counter"><b id="amount"></b> livros conquistados</div>
+   <strong id="rank"></strong><p id="completed"></p>
+   <div class="prize"><span>Próxima recompensa</span><b id="prize"></b></div>
+   <div class="friend"><b id="pet-name"></b><button id="custom">Personalizar ›</button></div>
+   <button class="unlock">Concluir tarefa de exemplo</button>
+  </aside>
+ </div>
+ <div class="other" hidden></div>
+ <p class="caption">A coleção é fictícia. As mudanças valem apenas nesta demonstração.</p>
+</div></section><section class="wrap block offline"><img class="buddy" src="assets/slate.svg" alt="">
+ <div><small>Seus dados</small><h2>Estude até sem internet.</h2>
+ <p>Depois da instalação, suas notas, tarefas e sessões de foco ficam disponíveis offline. O tutor com IA precisa de conexão.</p><p>Os registros ficam no dispositivo. Para guardar uma cópia ou mudar de computador, exporte seu perfil em <b>Configurações → Transferência de dados</b>.</p></div>
+</section><section class="wrap block faq" id="duvidas"><h2>Dúvidas frequentes</h2>
+<details><summary>Como instalo o UniControl no computador?</summary><p>Baixe o arquivo EXE e abra-o no Windows de 64 bits. Confirme a instalação e siga as instruções. Na primeira instalação, mantenha a conexão com a internet para baixar o Electron.</p></details>
+<details><summary>Preciso estar conectado para estudar?</summary><p>Após a instalação, você pode consultar notas, organizar tarefas e usar o modo foco offline. Recursos que usam serviços externos, como o tutor com IA, precisam de conexão.</p></details>
+<details><summary>Onde ficam meus dados?</summary><p>Os registros ficam no dispositivo. Para guardar uma cópia ou mudar de computador, use Configurações → Transferência de dados. Mantenha o arquivo de backup em um local seguro.</p></details>
+<details><summary>O que significa a versão Beta?</summary><p>A versão 3.0.0 Beta (Decolagem 33.1) está em fase de testes. Faça um backup dos seus registros antes de instalar uma atualização.</p></details></section>
+<section class="cta wave" id="download"><div class="wrap">
+<h2>Comece seu semestre com o UniControl.</h2>
+<div class="platforms"><button class="btn light" disabled title="Em breve para Windows"><svg aria-hidden="true"><use href="#windows"/></svg>Baixar para Windows</button><button class="btn light" disabled title="Em breve na Google Play"><svg aria-hidden="true"><use href="#googlePlay"/></svg>Baixar para Android</button></div>
+<p>O UniControl para Android estará disponível na Google Play.</p>
+<p>Windows 64 bits · Decolagem 33.1 · 3.0.0 Beta · EXE de 17,6 MB</p>
+<p>No Windows, conecte-se à internet na primeira instalação para baixar o Electron. Antes de atualizar, exporte uma cópia dos seus dados.</p>
+<details><summary>Histórico de atualizações</summary>
+<p><b>3.0.0 Beta · Decolagem 33.1</b> — Modelos de nota na Primeira Missão, relatórios em escala comum e lembretes para até 31 dias.</p><p><b>2.9.2 Beta · Harmonia</b> — Biblioteca Orbital organizada em Estante, Acervo, Conquistas e Ambiente.</p>
+<p><b>2.9.1 Beta · Harmonia</b> — Simulação da prova substitutiva, quatro abas de estudos e dois relógios no Modo Foco.</p>
+<p><b>2.9.0 Beta · Constelação</b> — Linha do tempo, amizade com o gato, livros, troféus e estudo livre.</p></details>
+<a href="../suporte.html">Acessar a central de suporte ↗</a>
+</div></section></main>
+<footer class="wrap"><a class="brand" href="#inicio"><img src="assets/marca.svg" width="28" alt="">UniControl</a><a href="../index.html">Uma publicação da Motif Studios ↗</a><a href="../suporte.html">Suporte</a></footer>
+<dialog aria-labelledby="shotTitle"><div><h3 id="shotTitle"></h3><button aria-label="Fechar prévia">×</button></div><img id="shot" alt=""><p>Prévia da interface do UniControl.</p></dialog>
+</body></html>
+
+
+
+
+
+
+

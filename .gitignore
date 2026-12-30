@@ -1,0 +1,6 @@
+/unicontrol/downloads/
+*.exe
+*.apk
+*.zip
+.env*
+*.dpapi
