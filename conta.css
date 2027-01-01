@@ -1,0 +1,43 @@
+@font-face{font-family:Manrope;src:url(unicontrol/assets/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+:root{font:16px/1.55 Manrope,system-ui,sans-serif;color:#102b59;background:#f3f7ff}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 0 65%,#dceaff,transparent 60%)}
+header,main,footer{width:min(1060px,92%);margin:auto}
+header,header a,footer{display:flex;align-items:center;gap:10px}
+header{justify-content:space-between;padding:20px 0}
+header a:first-child{font-size:23px;font-weight:800;color:#102b59;letter-spacing:-1px}
+a{color:#164bca;font-weight:700;text-decoration:none}
+a:hover{text-decoration:underline}
+main{display:grid;grid-template-columns:1fr minmax(350px,440px);gap:8%;align-items:center;padding:48px 0}
+.intro{font-size:clamp(18px,2vw,22px)}
+.intro img{display:block;filter:drop-shadow(0 8px 10px #102b5920)}
+h1,h2{letter-spacing:-.055em;line-height:1.08;margin:20px 0}
+h1{font-size:clamp(42px,6vw,74px)}
+h2{font-size:32px;margin:0 0 24px}
+.card{padding:clamp(24px,4vw,42px);border:1px solid #d7e3fa;border-radius:28px;background:white;box-shadow:0 20px 60px #102b5910;min-width:0}
+.note,footer{font-size:15px;color:#445d7d}
+.note{margin:18px 0 0}
+button,input{font:inherit;width:100%;padding:13px 16px;border-radius:14px;border:1px solid #164bca}
+button{color:white;background:#164bca;cursor:pointer;font-weight:800}
+button.outline{background:white;color:#164bca}
+button:hover{filter:brightness(.94)}
+button:disabled{opacity:.65;cursor:wait}
+input{display:block;margin:7px 0 16px;color:inherit;border-color:#acbfde}
+label{font-weight:700}
+:focus-visible{outline:3px solid #ff8000;outline-offset:3px}
+details{margin-top:22px;border-top:1px solid #dce6f6;padding-top:16px}
+summary{color:#164bca;cursor:pointer;font-weight:700}
+form{margin-top:18px}
+.hint{margin:0 0 20px;color:#445d7d}
+#identity{font-weight:800;overflow-wrap:anywhere}
+.product{display:block;margin:20px 0}
+#notice:not(:empty){padding:13px;background:#edf4ff;border-radius:12px;margin:16px 0 0}
+#notice:empty{margin:0}
+footer{justify-content:center;gap:22px;padding:24px 0}
+@media(max-width:780px){
+ main{grid-template-columns:1fr;gap:26px;max-width:480px;padding:20px 0}
+ .intro img{width:48px;height:48px;float:left;margin-right:14px}
+ h1{font-size:clamp(30px,8vw,40px);line-height:48px;margin:0}
+ .intro p{clear:both;margin:12px 0 0}
+ header a:first-child{font-size:19px}
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://vgmtdtkchxctaszxxlzf.supabase.co; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Conta Motif · Motif Studios</title>
+<link rel="icon" href="assets/onca-motif.png">
+<link rel="stylesheet" href="conta.css">
+<script defer src="conta.js"></script>
+</head>
+<body>
+<header><a href="index.html"><img src="assets/onca-motif.png" width="40" height="40" alt="">Motif Studios</a><a href="suporte.html">Suporte ↗</a></header>
+<main>
+  <section class="intro">
+    <img src="unicontrol/assets/marca.svg" alt="" width="72" height="72">
+    <h1>Conta Motif</h1>
+    <p>Já usa o UniControl? Entre com a mesma Conta Google que você usa no aplicativo.</p>
+    <p class="note">Seu planejamento e seus backups continuam no UniControl. Você pode usar o aplicativo offline.</p>
+  </section>
+  <section class="card" aria-label="Acesso à Conta Motif">
+    <div id="login" hidden>
+      <h2>Entrar</h2>
+      <p class="hint">Exclusivo para contas existentes. Novos cadastros estão fechados.</p>
+      <button id="google" type="button">Continuar com Google</button>
+      <details><summary>Acesso por e-mail da equipe</summary>
+      <form id="mail" method="post">
+        <label for="email">E-mail da conta</label>
+        <input type="email" id="email" required maxlength="254" autocomplete="email" placeholder="voce@exemplo.com">
+        <button class="outline">Receber link de acesso</button>
+      </form>
+      <p class="note">Neste beta, só integrantes da equipe do projeto recebem links. Abra o link no mesmo navegador em que o solicitou. Se você usa e-mail e senha no UniControl, seu acesso no aplicativo continua igual.</p></details>
+    </div>
+    <div hidden id="account">
+      <h2>Minha conta</h2>
+      <p id="identity" dir="auto"></p>
+      <p>Use esse mesmo endereço no UniControl para Windows e Android.</p>
+      <a class="product" href="unicontrol/index.html">Conhecer o UniControl ↗</a>
+      <button id="logout">Sair do site</button>
+    </div>
+    <p role="status" aria-live="polite" id="notice">Preparando o acesso…</p>
+    <noscript>Ative o JavaScript para entrar.</noscript>
+  </section>
+</main>
+<footer><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a></footer>
+</body>
+</html>

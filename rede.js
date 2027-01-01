@@ -7,6 +7,7 @@
   <div id="destinos" hidden>
   <a href="${base}index.html"><img src="${base}assets/onca-motif.png" alt=""><span>Motif Studios<small>Início da publisher</small></span></a>
   <a href="${base}index.html#sobre">Sobre o estúdio</a>
+  <a href="${base}conta.html">Conta Motif</a>
   <div>Produtos</div>
   <a href="${uc}index.html"><img src="${uc}assets/marca.svg" alt=""><span>UniControl<small>Organização acadêmica</small></span></a>
   <a href="${base}suporte.html">Central de suporte</a></div>`
